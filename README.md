@@ -66,13 +66,9 @@ I enjoy exploring machines, understanding engineering, and getting out on the ro
   <img src="https://streak-stats.demolab.com?user=Adithyansnair04&theme=tokyonight&hide_border=true&background=0D1117" width="70%" />
 </p>---
 
-"06" — Connect With Me
+---
 
 <p align="center">
-  <a href="https://github.com/Adithyansnair04">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
-</p><p align="center">
   <i>"Stay curious. Keep building. Never stop exploring."</i>
 </p><p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,100:09090b&height=100&section=footer" width="100%" />
