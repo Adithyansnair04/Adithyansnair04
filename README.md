@@ -32,14 +32,14 @@ Beyond the screen, I'm fascinated by automobiles, motorcycles, mechanical engine
 
 "Artificial Intelligence" · "LLMs" · "Backend Engineering" · "REST APIs" · "System Design" · "Computer Vision"
 
-"03" — Selected Projects
+### `03` — Selected Projects
 
-Project| Description
-"WPINV" (https://github.com/Adithyansnair04/WPINV)| AI-powered WhatsApp invoice automation
-"WildguardAI" (https://github.com/Adithyansnair04/WildguardAI)| Wildlife detection using computer vision
-"CogenLab" (https://github.com/Adithyansnair04/CogenLab)| Python development and experimentation
-"4aksharampadikk" (https://github.com/Adithyansnair04/4aksharampadikk)| Student, alumni and mentor networking
-
+| Project | Description |
+|:---|:---|
+| [WPINV](https://github.com/Adithyansnair04/WPINV) | AI-powered WhatsApp invoice automation |
+| [WildguardAI](https://github.com/Adithyansnair04/WildguardAI) | Wildlife detection using computer vision |
+| [CogenLab](https://github.com/Adithyansnair04/CogenLab) | Python development and experimentation |
+| [4aksharampadikk](https://github.com/Adithyansnair04/4aksharampadikk) | Student, alumni and mentor networking |
 ---
 
 "04" — Beyond Code
