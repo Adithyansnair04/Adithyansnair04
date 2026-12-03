@@ -32,7 +32,6 @@ Beyond the screen, I'm fascinated by automobiles, motorcycles, mechanical engine
 
 "Artificial Intelligence" · "LLMs" · "Backend Engineering" · "REST APIs" · "System Design" · "Computer Vision"
 
----
 "03" — Selected Projects
 
 Project| Description
@@ -40,30 +39,6 @@ Project| Description
 "WildguardAI" (https://github.com/Adithyansnair04/WildguardAI)| Wildlife detection using computer vision
 "CogenLab" (https://github.com/Adithyansnair04/CogenLab)| Python development and experimentation
 "4aksharampadikk" (https://github.com/Adithyansnair04/4aksharampadikk)| Student, alumni and mentor networking
-
----
-
-"04" — Beyond Code
-
-<p align="center">
-  <img src="https://img.shields.io/badge/🏍️_Motorcycles-Explorer-172554?style=flat-square" />
-  <img src="https://img.shields.io/badge/🚗_Automobiles-Enthusiast-334155?style=flat-square" />
-  <img src="https://img.shields.io/badge/⚙️_Engineering-Curious-475569?style=flat-square" />
-  <img src="https://img.shields.io/badge/🌍_Exploration-Always_On-1e40af?style=flat-square" />
-</p>Interested in how things work — from the mechanics of an engine to the architecture behind a scalable software system.
-
-I enjoy exploring machines, understanding engineering, and getting out on the road whenever I can.
-
-"04" — Beyond Code
-
-<p align="center">
-  <img src="https://img.shields.io/badge/🏍️_Motorcycles-Explorer-172554?style=flat-square" />
-  <img src="https://img.shields.io/badge/🚗_Automobiles-Enthusiast-334155?style=flat-square" />
-  <img src="https://img.shields.io/badge/⚙️_Engineering-Curious-475569?style=flat-square" />
-  <img src="https://img.shields.io/badge/🌍_Exploration-Always_On-1e40af?style=flat-square" />
-</p>Interested in how things work — from the mechanics of an engine to the architecture behind a scalable software system.
-
-I enjoy exploring machines, understanding engineering, and getting out on the road whenever I can.ttps://github.com/Adithyansnair04/4aksharampadikk)| Student, alumni and mentor networking
 
 ---
 
